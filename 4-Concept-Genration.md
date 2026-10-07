@@ -5,6 +5,8 @@
 <img width="1536" height="1024" alt="9ae2ae9e-e63b-415b-b32b-2cbb3333663a" src="https://github.com/user-attachments/assets/e50105f1-50d8-407e-a070-15acf61f18cd" />
 
  ## 4.3 MORPHOLOGICAL CHART
+<img width="2000" height="1350" alt="morphological-chart" src="https://github.com/user-attachments/assets/65a148a3-633d-4f65-a857-0b83c5902bda" />
+
 
  
 
