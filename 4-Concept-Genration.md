@@ -12,6 +12,7 @@
 <img width="1200" height="1600" alt="2a5c250d-3635-44f0-8c16-5889a0ffa8ad" src="https://github.com/user-attachments/assets/439f27b7-c6ac-40c8-83a8-adda979f4247" />
 
  ### DESIGN-2
+<img width="2113" height="2877" alt="4817" src="https://github.com/user-attachments/assets/1237754d-5d2e-4b44-ac78-bd887e2cabf8" />
 
 
  ### DESIGN-3
