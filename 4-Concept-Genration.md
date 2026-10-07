@@ -5,6 +5,8 @@
 <img width="1536" height="1024" alt="9ae2ae9e-e63b-415b-b32b-2cbb3333663a" src="https://github.com/user-attachments/assets/e50105f1-50d8-407e-a070-15acf61f18cd" />
 
  ## 4.3 MORPHOLOGICAL CHART
+<img width="1582" height="901" alt="image" src="https://github.com/user-attachments/assets/b81ac943-8ede-474c-af54-c46fccf4e3b0" />
+
 
  ## 4.4 GENERATED CONCEPTS
  ### DESIGN-1
