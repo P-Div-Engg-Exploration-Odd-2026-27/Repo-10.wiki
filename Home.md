@@ -1,1 +1,2 @@
-<img width="1672" height="941" alt="Automatic Cup Dispenser_ Servo Dual-Cam Design" src="https://github.com/user-attachments/assets/c2f22e9a-5563-49c3-8508-f0001333510b" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-10-08 at 11 31 20 AM" src="https://github.com/user-attachments/assets/92a71ae7-30eb-4c8a-8214-d27ba97718bb" />
