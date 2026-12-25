@@ -1,5 +1,4 @@
  ## 4.1 ESTABLISHING FUNCTIONS
-  ## Establishing Functions
 
 **Overall function:** Dispense exactly one cup on user request.
 
