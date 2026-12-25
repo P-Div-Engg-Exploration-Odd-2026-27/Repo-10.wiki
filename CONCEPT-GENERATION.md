@@ -4,19 +4,16 @@
 
 | No. | Function | Achieved by |
 |---|---|---|
-| 1 | Supply power | 12 V supply, buck converter, main switch |
+| 1 | Supply power | 12 V Supply, 5V Supply main switch |
 | 2 | Detect the user | HC-SR04 ultrasonic sensor |
 | 3 | Control the sequence | ESP32 |
-| 4 | Convert electrical energy into rotation | A4988 driver, NEMA 17 motor |
+| 4 | Convert electrical energy into rotation | 12V DC Gear motor |
 | 5 | Find the home position | Limit switch |
-| 6 | Convert rotation into timed motion | Cam and follower, linkage |
-| 7 | Hold the second cup | Retaining fingers |
-| 8 | Release only the bottom cup | Sliding gate |
+| 6 | Convert rotation into timed motion | DC motor, ESP32 and Limit Switch collectively|
+| 7 | Hold the second cup | Sliders |
+| 8 | Release only the bottom cup | Sliders|
 | 9 | Store and feed the cup stack | Cup magazine (gravity feed) |
-| 10 | Guide the cup to the outlet | Acrylic funnel and tray |
 | 11 | Reset the moving parts | Return springs |
-| 12 | Confirm the cup was dispensed | IR sensor |
-| 13 | Show the status | LCD, LED, buzzer |
 
  ## 4.2 FUNCTION TREE
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d7227c49-29eb-4bfa-b4c1-360cbe49f7b2" />
